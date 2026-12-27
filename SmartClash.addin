@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RevitAddIns>
+  <AddIn Type="Application">
+    <Name>Smart Clash Prevention</Name>
+    <Assembly>SmartClash\SmartClash.dll</Assembly>
+    <AddInId>3F7A9C21-5B84-4E0D-A6C2-91D4E7B8F015</AddInId>
+    <FullClassName>SmartClash.App</FullClassName>
+    <VendorId>AXON</VendorId>
+    <VendorDescription>AXON MEP</VendorDescription>
+  </AddIn>
+</RevitAddIns>
